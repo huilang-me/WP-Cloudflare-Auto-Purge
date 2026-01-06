@@ -23,6 +23,9 @@
 * 输入您的 **Zone ID**。
 * 输入您的 **Cloudflare API Token** (需具备 `Zone.Cache Purge` 权限)。
 
+## ⚠️ Cloudflare 缓存规则配置参考
+
+👉 https://huilang.me/wp-cloudflare-smart-auto-purge/
 
 
 ## 📸 插件界面预览

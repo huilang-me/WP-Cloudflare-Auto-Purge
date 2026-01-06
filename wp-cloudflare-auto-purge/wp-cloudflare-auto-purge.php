@@ -283,7 +283,7 @@ class CF_Smart_Purge {
      * 设置页面快捷链接
      */
     public function plugin_action_links($links) {
-        $settings_link = sprintf('<a href="%s">%s</a>', admin_url('options-general.php?page=cf-purge-settings'), '设置');
+        $settings_link = sprintf('<a href="%s">%s</a>', admin_url('options-general.php?page=cf-purge-settings'), __('Settings'));
         array_unshift($links, $settings_link);
         return $links;
     }
